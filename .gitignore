@@ -1,9 +1,11 @@
 *.pdf
 *.html
 .posit
+quiz9.r
 
 !table01_conflict_summary.pdf
 !table03_lm_coefficients.html
 !table03_lm_coefficients.pdf
 !table04_mi_comparison.pdf
 !table05_sim_confounders.pdf
+!table06_median_diff_bootstrap.pdf
